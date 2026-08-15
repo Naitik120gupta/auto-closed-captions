@@ -1,5 +1,4 @@
-# Intelligent CC Suggestion Tool — DMP 2026 Demo
-
+# Intelligent CC Suggestion Tool
 ## What This Demo Covers
 
 This is a **complete end-to-end working demo** of all three pipeline goals described in the ticket:
