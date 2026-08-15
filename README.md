@@ -1,12 +1,5 @@
 # Intelligent CC Suggestion Tool — DMP 2026 Demo
 
-**Contributor:** Naitik Gupta
-**Organisation:** PlanetRead  
-**Issue:** [#2 — Intelligent CC Generation](https://github.com/PlanetRead/Intelligent-cc-generation/issues/2)  
-**Mentors:** @abinash-sketch, @keerthiseelan-planetread
-
----
-
 ## What This Demo Covers
 
 This is a **complete end-to-end working demo** of all three pipeline goals described in the ticket:
